@@ -11,10 +11,10 @@ sitemap:
   disable: true
 ---
 
-## Angaben gemÃ¤ÃŸ Â§ 5 DDG
+## Angaben gemäß § 5 DDG
 
 Lennart Moors\
-DÃ¶rnbergstraÃŸe 7\
+Dörnbergstraße 7\
 34119 Kassel\
 Deutschland
 
@@ -22,6 +22,6 @@ Deutschland
 
 E-Mail: {{< email >}}
 
-## Verantwortlich fÃ¼r den Inhalt nach Â§ 18 Abs. 2 MStV
+## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
 Lennart Moors, Anschrift wie oben.
