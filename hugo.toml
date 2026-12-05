@@ -14,9 +14,8 @@ enableEmoji = false
 
 [params]
   env = "production"
-  # TODO: your name and a one-line description (used by search engines)
-  author = "Your Name"
-  description = "Personal website and blog of Your Name."
+  author = "Lennart M."
+  description = "Personal website and blog of Lennart M., computational and organometallic chemist."
   defaultTheme = "auto"
   ShowReadingTime = true
   ShowPostNavLinks = true
@@ -29,17 +28,12 @@ enableEmoji = false
     text = "[Impressum](/impressum/) · [Datenschutz](/datenschutz/)"
 
   [params.homeInfoParams]
-    # TODO: headline and short intro on the start page
-    Title = "Hi, I'm Your Name"
-    Content = "Short introduction: who you are, what you work on, and what this blog is about."
+    Title = "Hi, I'm Lennart"
+    Content = "Chemist in computational and organometallic chemistry. Notes on chemistry, scientific programming and what I'm working on."
 
-  # TODO: fill in or delete the profiles you don't want to show
   [[params.socialIcons]]
     name = "github"
     url = "https://github.com/sluive"
-  [[params.socialIcons]]
-    name = "email"
-    url = "mailto:hello@sluive.com"
 
 [menu]
   [[menu.main]]
@@ -57,6 +51,10 @@ enableEmoji = false
     name = "Search"
     url = "/search/"
     weight = 30
+
+# HTML minification would turn the entity-encoded email back into plain text.
+[minify]
+  disableHTML = true
 
 [markup.goldmark.renderer]
   unsafe = false

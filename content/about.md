@@ -2,13 +2,16 @@
 title: "About"
 showToc: false
 hideMeta: true
+description: "About Lennart M., computational and organometallic chemist at the University of Kassel."
 ---
 
-<!-- TODO: replace this text with your own -->
+I'm Lennart, a chemist working in computational and organometallic chemistry
+at the University of Kassel.
 
-Hi, I'm **Your Name**. Write a few sentences here about who you are, your background,
-and what you are working on.
+Besides lab and computational work, I write my own software for quantum-chemical
+calculations and for visualising their results. This blog is where I write about
+chemistry, scientific programming and things I come across along the way.
 
 ## Contact
 
-Email: [hello@sluive.com](mailto:hello@sluive.com)
+The easiest way to reach me is by email: {{< email >}}
