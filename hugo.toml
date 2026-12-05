@@ -14,8 +14,8 @@ enableEmoji = false
 
 [params]
   env = "production"
-  author = "Lennart M."
-  description = "Personal website and blog of Lennart M., computational and organometallic chemist."
+  author = "Lennart Moors"
+  description = "Lennart Moors: materials chemist at the University of Kassel working on computational and organometallic chemistry. Personal website and blog."
   defaultTheme = "auto"
   ShowReadingTime = true
   ShowPostNavLinks = true
@@ -24,13 +24,33 @@ enableEmoji = false
   disableSpecial1stPost = true
   hideFooter = false
 
+  [params.assets]
+    favicon = "img/favicon.ico"
+    favicon16x16 = "img/favicon-16.png"
+    favicon32x32 = "img/favicon-32.png"
+    apple_touch_icon = "img/logo-dark-180.png"
+    theme_color = "#0b0e0e"
+
   [params.footer]
     text = "[Impressum](/impressum/) · [Datenschutz](/datenschutz/)"
 
   [params.homeInfoParams]
-    Title = "Hi, I'm Lennart"
-    Content = "Chemist in computational and organometallic chemistry. Notes on chemistry, scientific programming and what I'm working on."
+    Title = "Hi, I'm Lennart Moors"
+    Content = "Materials chemist at the University of Kassel, working on computational and organometallic chemistry. I started out in industrial engineering and have been building bridges between disciplines ever since."
 
+  [params.schema]
+    publisherType = "Person"
+    image = "img/logo-dark-180.png"
+    jobTitle = "Materials chemist"
+    worksFor = "University of Kassel"
+    sameAs = [
+      "https://github.com/sluive",
+      "https://www.linkedin.com/in/lennart-moors-801a2b131/",
+    ]
+
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://www.linkedin.com/in/lennart-moors-801a2b131/"
   [[params.socialIcons]]
     name = "github"
     url = "https://github.com/sluive"

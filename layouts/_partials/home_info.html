@@ -1,0 +1,26 @@
+{{- /* Home hero: text + logo, then the lattice -> meander "metamorphosis" band (tools/gen-art.mjs) */ -}}
+{{- with site.Params.homeInfoParams }}
+<article class="first-entry home-info hero">
+    <div class="hero-grid">
+        <div class="hero-text">
+            <header class="entry-header">
+                <h1>{{ .Title | markdownify }}</h1>
+            </header>
+            <div class="entry-content md-content">
+                {{ $opts := dict "display" "block" }}
+                {{ .Content | $.Page.RenderString $opts }}
+            </div>
+            <footer class="entry-footer">
+                {{ partial "social_icons.html" (dict "align" site.Params.homeInfoParams.AlignSocialIconsTo) }}
+            </footer>
+        </div>
+        <div class="hero-logo" aria-hidden="true">
+            <img class="only-light" src="{{ "img/logo-light.webp" | relURL }}" width="320" height="320" alt="">
+            <img class="only-dark" src="{{ "img/logo-dark.webp" | relURL }}" width="320" height="320" alt="">
+        </div>
+    </div>
+</article>
+<div class="metamorphosis-wrap">
+    {{ (resources.Get "art/metamorphosis.svg").Content | safeHTML }}
+</div>
+{{- end -}}

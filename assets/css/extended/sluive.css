@@ -1,0 +1,243 @@
+/* sluive.com theme: colours from the logo (lattice green, node red) and the maeander gold.
+   PaperMod loads every file in assets/css/extended/ after its own styles. */
+
+:root {
+    --theme: rgb(245, 244, 239);
+    --entry: rgb(252, 252, 249);
+    --primary: rgb(22, 26, 25);
+    --secondary: rgb(88, 98, 94);
+    --tertiary: rgb(214, 218, 212);
+    --content: rgb(34, 40, 38);
+    --code-bg: rgb(234, 236, 230);
+    --border: rgb(222, 225, 218);
+
+    --accent: rgb(31, 140, 70);      /* lattice / wave green */
+    --accent-glow: rgba(46, 170, 90, 0.28);
+    --node: rgb(200, 38, 45);        /* logo node red */
+    --gold: rgb(176, 124, 30);       /* maeander gold */
+    --lattice: rgb(150, 156, 152);
+    --tile: rgba(31, 140, 70, 0.05);
+}
+
+:root[data-theme="dark"] {
+    --theme: rgb(11, 14, 14);
+    --entry: rgb(20, 25, 24);
+    --primary: rgb(232, 236, 233);
+    --secondary: rgb(150, 162, 156);
+    --tertiary: rgb(44, 52, 50);
+    --content: rgb(205, 212, 208);
+    --code-block-bg: rgb(20, 25, 24);
+    --code-bg: rgb(30, 37, 35);
+    --border: rgb(34, 42, 40);
+
+    --accent: rgb(110, 230, 140);
+    --accent-glow: rgba(90, 240, 130, 0.30);
+    --node: rgb(232, 58, 58);
+    --gold: rgb(218, 166, 66);
+    --lattice: rgb(110, 116, 120);
+    --tile: rgba(110, 230, 140, 0.045);
+}
+
+/* Escher-style background: interlocking meander spirals in a pinwheel tessellation */
+body {
+    background: var(--theme);
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-color: var(--tile);
+    -webkit-mask: url("/img/tile.svg") repeat;
+    mask: url("/img/tile.svg") repeat;
+    -webkit-mask-size: 96px 96px;
+    mask-size: 96px 96px;
+}
+
+.list {
+    background: transparent;
+}
+
+/* Header logo */
+.logo a::before {
+    content: "";
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    margin-inline-end: 8px;
+    border-radius: 6px;
+    background: url("/img/logo-light-180.png") center / cover;
+    vertical-align: -6px;
+}
+
+[data-theme="dark"] .logo a::before {
+    background-image: url("/img/logo-dark-180.png");
+}
+
+/* Links and accents */
+.md-content a,
+.post-content a {
+    color: var(--accent);
+    box-shadow: 0 1px 0 var(--accent);
+}
+
+.md-content a:hover,
+.post-content a:hover {
+    box-shadow: 0 2px 0 var(--node);
+}
+
+#menu a:hover,
+#menu .active {
+    border-bottom: 2px solid var(--node);
+}
+
+.post-entry {
+    background: var(--entry);
+    border-color: var(--border);
+}
+
+.post-entry:hover {
+    border-color: var(--accent);
+}
+
+.footer a:hover {
+    color: var(--accent);
+}
+
+/* Theme-dependent images */
+.only-dark { display: none; }
+[data-theme="dark"] .only-dark { display: block; }
+[data-theme="dark"] .only-light { display: none; }
+
+/* Home hero */
+.hero {
+    background: transparent;
+    padding-bottom: 8px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 24px;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+    letter-spacing: -0.5px;
+}
+
+.hero-logo img {
+    width: 180px;
+    height: 180px;
+    border-radius: 24px;
+    box-shadow: 0 0 40px var(--accent-glow);
+}
+
+@media (max-width: 600px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero-logo {
+        order: -1;
+    }
+    .hero-logo img {
+        width: 112px;
+        height: 112px;
+        border-radius: 18px;
+    }
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+
+/* Lattice -> meander metamorphosis band */
+.metamorphosis-wrap {
+    margin: 0 0 var(--gap);
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--border);
+    background: var(--entry);
+}
+
+.metamorphosis {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 6 / 1;
+}
+
+@media (max-width: 600px) {
+    .metamorphosis {
+        height: 110px;
+        aspect-ratio: auto;
+    }
+}
+
+.metamorphosis .mm-edges line {
+    stroke: var(--lattice);
+    stroke-width: 1;
+}
+
+.metamorphosis .mm-nodes circle {
+    fill: var(--lattice);
+}
+
+.metamorphosis .mm-spirals path {
+    fill: none;
+    stroke: var(--gold);
+    stroke-width: 2.2;
+    stroke-linecap: square;
+}
+
+.metamorphosis .mm-wave {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 1.6;
+}
+
+.metamorphosis .mm-ticks line {
+    stroke: var(--accent);
+    stroke-width: 1;
+}
+
+.metamorphosis .mm-arrowhead {
+    fill: var(--accent);
+}
+
+.metamorphosis .mm-chain {
+    fill: none;
+    stroke: var(--node);
+    stroke-width: 3.5;
+    stroke-linejoin: round;
+}
+
+.metamorphosis .mm-rings circle {
+    fill: var(--entry);
+    stroke: var(--node);
+    stroke-width: 2.6;
+}
+
+.metamorphosis .mm-glow-in {
+    stop-color: var(--accent);
+    stop-opacity: 0.35;
+}
+
+.metamorphosis .mm-glow-out {
+    stop-color: var(--accent);
+    stop-opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .metamorphosis .mm-wave,
+    .metamorphosis .mm-ticks {
+        animation: mm-drift 14s linear infinite;
+    }
+}
+
+@keyframes mm-drift {
+    from { transform: translateX(0); }
+    to { transform: translateX(-160px); }
+}

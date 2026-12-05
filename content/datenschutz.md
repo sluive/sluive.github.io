@@ -3,7 +3,7 @@ title: "Datenschutzerklärung"
 showToc: false
 searchHidden: true
 hideMeta: true
-description: "Datenschutzerklärung"
+description: "Wie diese Website mit Daten umgeht"
 robotsNoIndex: true
 build:
   list: never

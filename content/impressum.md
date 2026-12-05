@@ -3,7 +3,7 @@ title: "Impressum"
 showToc: false
 searchHidden: true
 hideMeta: true
-description: "Impressum"
+description: "Anbieterkennzeichnung"
 robotsNoIndex: true
 build:
   list: never
