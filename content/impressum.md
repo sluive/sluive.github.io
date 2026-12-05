@@ -1,4 +1,4 @@
----
+﻿---
 title: "Impressum"
 showToc: false
 searchHidden: true
@@ -11,10 +11,10 @@ sitemap:
   disable: true
 ---
 
-## Angaben gemäß § 5 DDG
+## Angaben gemÃ¤ÃŸ Â§ 5 DDG
 
-Lennart M.\
-Dörnbergstraße 7\
+Lennart Moors\
+DÃ¶rnbergstraÃŸe 7\
 34119 Kassel\
 Deutschland
 
@@ -22,6 +22,6 @@ Deutschland
 
 E-Mail: {{< email >}}
 
-## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
+## Verantwortlich fÃ¼r den Inhalt nach Â§ 18 Abs. 2 MStV
 
-Lennart M., Anschrift wie oben.
+Lennart Moors, Anschrift wie oben.
